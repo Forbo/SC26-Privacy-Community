@@ -34,6 +34,8 @@ Repo for the SAINTCON Privacy Community's inaugural year.
     - Comparison Chart (See also "FIG" below) - https://docs.google.com/spreadsheets/d/115L6LpQg_UX638IyUfdwGhRS7dIU3lKwz6fjAcDtE-0/edit?gid=0#gid=0
     - EasyOptOuts - https://www.easyoptouts.com
   - DIY (Hard mode, but free)
+    - f*ck data brokers - Free, MIT-licensed Python tool that runs locally and prepares, tracks, and follows up on deletion and opt-out requests - https://databrokers.dev/
+      - Source - https://github.com/gary23w/f-ck_data_brokers
     - BADBOOL - Big-Ass Data Broker Opt-Out List - https://github.com/yaelwrites/Big-Ass-Data-Broker-Opt-Out-List
       - FIG - Fill in the Gaps of Paid Removal Services, BADBOOL Supplement - (2nd Tab of Spreadsheet) https://docs.google.com/spreadsheets/d/115L6LpQg_UX638IyUfdwGhRS7dIU3lKwz6fjAcDtE-0/edit?gid=0#gid=0
       - Donate - https://ko-fi.com/kofisupporter11745
