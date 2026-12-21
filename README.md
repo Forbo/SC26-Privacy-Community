@@ -37,6 +37,7 @@ Repo for the SAINTCON Privacy Community's inaugural year.
     - BADBOOL - Big-Ass Data Broker Opt-Out List - https://github.com/yaelwrites/Big-Ass-Data-Broker-Opt-Out-List
       - FIG - Fill in the Gaps of Paid Removal Services, BADBOOL Supplement - (2nd Tab of Spreadsheet) https://docs.google.com/spreadsheets/d/115L6LpQg_UX638IyUfdwGhRS7dIU3lKwz6fjAcDtE-0/edit?gid=0#gid=0
       - Donate - https://ko-fi.com/kofisupporter11745
+    - [f*ck Data Brokers](https://databrokers.dev/) - Free, MIT-licensed local Python tool that prepares registry-based opt-out and deletion requests. It does not search broker sites or prove deletion; review recipients and personal fields before sending.
     - Extreme Privacy Personal Data Removal Workbook - https://inteltechniques.com/data/workbook.pdf
 
 ## Organizations
